@@ -1,0 +1,27 @@
+# Public documentation repository: never commit local app/build data
+/bin/
+/obj/
+/src/
+/tests/
+/publish/
+/dist/
+/staging/
+/Data/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.xpi
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.log
+*.pfx
+*.snk
+.env
+.env.*
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
