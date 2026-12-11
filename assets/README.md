@@ -1,5 +1,3 @@
 # Public branding
 
-`logo.svg` and `logo-dark.svg` are unchanged assets from the approved Continium design v1.0.0. `banner.png` is repository-specific branding derived from the official accent colors and segmented-circle logo. `design-preview/` contains unchanged PNG exports from the approved prototype, not screenshots of a compiled desktop app. Download speeds, sample files and browser states are illustrative.
-
-When the real application is available, add actual captures to `screenshots/` and update the README. Remove or redact all private URLs, file names and paths from actual captures. Confirm public distribution rights for all assets before publishing.
+`logo.svg`, `logo-dark.svg`, `banner.png` and `social-preview.png` use the approved Continium v2.0 brand direction, reconstructed as vector artwork with restrained shading. The design preview screenshots remain the original approved v1.0 prototype references and may show the previous logo; they are not screenshots of a compiled application. Replace them with actual captures after release validation. Confirm asset distribution rights and redact sensitive information before publishing.
