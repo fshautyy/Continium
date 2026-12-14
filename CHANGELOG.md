@@ -2,10 +2,9 @@
 
 Public release history for Continium. Version numbers will follow a consistent major.minor.patch scheme.
 
-## Unreleased
+## 1.0.0 — 2026-12-14
 
-- Public documentation and distribution repository prepared.
-- Core download engine and management services under development; desktop and browser integration in progress.
-- No public binary release yet.
+First public release. Windows x64 portable application, Chromium and Firefox browser extensions.
+See the [release notes](https://github.com/fshautyy/Continium/releases/tag/v1.0.0) and [known limitations](KNOWN-LIMITATIONS.md).
 
 Only changes shipped in published binaries will be recorded under versioned headings.
